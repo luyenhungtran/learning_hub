@@ -1,0 +1,43 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist-ssr/
+*.local
+
+# local development database (PGlite data dir) & uploads
+.localdb/
+pgdata/
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# workspace housekeeping (not part of the app repo)
+skills/
+upload/
+download/
+scripts-agent/
+
+# logs / caches
+logs/
+*.log
+.eslintcache
+.cache/
+coverage/
+.vite/
+supabase/.temp/
+
+# editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# TypeScript build cache
+*.tsbuildinfo

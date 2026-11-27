@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="ui-sans-serif, system-ui, sans-serif">
+  <text x="20" y="24" font-size="14" font-weight="600" fill="#64748b">10.000 người — diện tích tỉ lệ với số người</text>
+  <rect x="20" y="40" width="680" height="120" rx="8" fill="#94a3b8" fill-opacity="0.12" stroke="#94a3b8" stroke-opacity="0.5"/>
+  <rect x="20" y="40" width="6.8" height="120" fill="#ef4444" fill-opacity="0.55"/>
+  <text x="46" y="66" font-size="13" fill="#64748b">Không bệnh: 9.900 người (99%)</text>
+  <text x="20" y="182" font-size="12" fill="#ef4444">↑ Có bệnh: 100 người (1%)</text>
+  <text x="20" y="216" font-size="14" font-weight="600" fill="#64748b">Trong 594 ca dương tính:</text>
+  <rect x="20" y="230" width="113" height="40" rx="6" fill="#10b981" fill-opacity="0.25" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="76" y="255" font-size="13" fill="#059669" text-anchor="middle">99 thật</text>
+  <rect x="141" y="230" width="559" height="40" rx="6" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-opacity="0.6"/>
+  <text x="420" y="255" font-size="13" fill="#b45309" text-anchor="middle">495 dương tính giả</text>
+  <text x="20" y="292" font-size="13" fill="#64748b">P(bệnh | dương tính) = 99 / 594 ≈ 16,7% — không phải 99%.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="ui-sans-serif, system-ui, sans-serif">
+  <text x="20" y="26" font-size="14" font-weight="600" fill="#64748b">Python list — mỗi phần tử là một object riêng, vòng lặp chạy trong interpreter</text>
+  <g>
+    <rect x="20" y="42" width="120" height="46" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="80" y="70" font-size="14" fill="#b45309" text-anchor="middle">int 1</text>
+    <rect x="160" y="42" width="120" height="46" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="220" y="70" font-size="14" fill="#b45309" text-anchor="middle">int 2</text>
+    <rect x="300" y="42" width="120" height="46" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="360" y="70" font-size="14" fill="#b45309" text-anchor="middle">int 3</text>
+    <rect x="440" y="42" width="120" height="46" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="500" y="70" font-size="14" fill="#b45309" text-anchor="middle">int 4</text>
+    <text x="590" y="70" font-size="14" fill="#64748b">… n object</text>
+  </g>
+  <text x="20" y="136" font-size="14" font-weight="600" fill="#64748b">NumPy ndarray — một khối nhớ liên tục, kiểu đồng nhất, vòng lặp chạy trong C</text>
+  <g>
+    <rect x="20" y="152" width="540" height="46" rx="8" fill="#6366f1" fill-opacity="0.14" stroke="#6366f1" stroke-opacity="0.55"/>
+    <line x1="155" y1="152" x2="155" y2="198" stroke="#6366f1" stroke-opacity="0.35"/>
+    <line x1="290" y1="152" x2="290" y2="198" stroke="#6366f1" stroke-opacity="0.35"/>
+    <line x1="425" y1="152" x2="425" y2="198" stroke="#6366f1" stroke-opacity="0.35"/>
+    <text x="87" y="180" font-size="14" fill="#4f46e5" text-anchor="middle">1</text>
+    <text x="222" y="180" font-size="14" fill="#4f46e5" text-anchor="middle">2</text>
+    <text x="357" y="180" font-size="14" fill="#4f46e5" text-anchor="middle">3</text>
+    <text x="492" y="180" font-size="14" fill="#4f46e5" text-anchor="middle">4</text>
+    <text x="590" y="180" font-size="14" fill="#64748b">dtype=int64</text>
+  </g>
+  <text x="20" y="234" font-size="13" fill="#64748b">a + b → một lời gọi C duy nhất duyệt toàn bộ khối nhớ (SIMD), không cấp phát object trung gian.</text>
+</svg>
