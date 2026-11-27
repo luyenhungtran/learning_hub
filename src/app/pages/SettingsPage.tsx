@@ -146,7 +146,7 @@ export default function SettingsPage() {
                 {env.backend === 'supabase' ? 'Supabase Auth (đăng nhập bằng email/mật khẩu)' : 'Backend cục bộ PGlite — chỉ dùng cho phát triển'}
               </p>
             </div>
-            <Button variant="outline" size="sm" onClick={() => void signOut().then(() => (window.location.href = '/login'))}>
+            <Button variant="outline" size="sm" onClick={() => void signOut().then(() => window.location.assign(`${import.meta.env.BASE_URL}login`))}>
               Đăng xuất
             </Button>
           </div>

@@ -104,6 +104,16 @@ VITE_SUPABASE_COVER_BUCKET=course-covers
 - Storage `course-covers`: đọc public, ghi/xoá chỉ trong thư mục `{auth.uid()}/`.
 - `anon` không được grant gì; service key không bao giờ xuất hiện trong bundle.
 
+## Deploy trên GitHub Pages
+
+1. Hoàn tất cấu hình Supabase ở trên, bao gồm migration và tài khoản đăng nhập.
+2. Trong **Settings → Secrets and variables → Actions → Variables** của kho GitHub,
+   tạo `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY`. Dùng khóa publishable hoặc
+   anon của Supabase.
+3. Trong **Settings → Pages**, chọn **GitHub Actions** cho mục **Source**.
+4. Chạy workflow **Deploy to GitHub Pages** trên nhánh `main` trong tab **Actions**.
+   Mỗi lần push lên `main` sẽ tự triển khai lại sau khi cấu hình xong.
+
 ## Deploy (Vercel / Cloudflare Pages)
 
 - Framework: **Vite** · Build command: `npm run build` · Output: `dist`.

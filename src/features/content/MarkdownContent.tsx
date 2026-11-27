@@ -222,7 +222,10 @@ const makeComponents = (renderQuestion?: (embedKey: string) => React.ReactNode):
   }) as unknown as LooseComponents['a'],
   img: ((props: Record<string, React.ReactNode>) => {
     const { src, alt } = props as { src?: string; alt?: string };
-    return <img src={src} alt={alt ?? ''} loading="lazy" />;
+    const imageSrc = src && /^\/(artif-self|illustrations)\//.test(src)
+      ? `${import.meta.env.BASE_URL}${src.slice(1)}`
+      : src;
+    return <img src={imageSrc} alt={alt ?? ''} loading="lazy" />;
   }) as unknown as LooseComponents['img'],
 });
 

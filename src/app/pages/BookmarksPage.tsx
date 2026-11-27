@@ -87,9 +87,9 @@ export default function BookmarksPage() {
                     <ul className="mt-2 space-y-1 border-t border-border pt-2">
                       {items.filter((item) => item.anchor).map((item) => (
                         <li key={item.id} className="flex items-center justify-between gap-2 text-xs">
-                          <a href={`/lessons/${lessonId}#${item.anchor}`} className="truncate text-primary hover:underline">
+                          <Link reloadDocument to={`/lessons/${lessonId}#${item.anchor}`} className="truncate text-primary hover:underline">
                             #{item.anchor}
-                          </a>
+                          </Link>
                           <span className="flex items-center gap-2">
                             <span className="text-2xs text-muted-foreground">{formatDate(item.created_at)}</span>
                             <Button variant="ghost" size="icon-sm" aria-label="Xoá đánh dấu" onClick={() => void remove(item.id)}>
